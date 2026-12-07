@@ -1,1 +1,0 @@
-# photobooth-strip-flipbook-website
