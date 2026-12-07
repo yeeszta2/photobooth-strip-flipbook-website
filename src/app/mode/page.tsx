@@ -1,6 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { useFrames, Mode } from "@/components/FramesProvider";
+import { useFrames, type Mode } from "src/components/FramesProvider.tsx";
 
 export default function ModePage() {
   const { setMode } = useFrames(), router = useRouter();
