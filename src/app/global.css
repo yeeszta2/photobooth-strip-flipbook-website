@@ -1,7 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-@layer base { body { @apply bg-bg text-ink antialiased; font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif; } }
+@layer base { body { @apply bg-bg text-ink antialiased; min-height: 100vh; margin: 0; font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif; } }
 @layer components {
   .btn { @apply inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-brand px-5 text-sm font-extrabold text-white transition hover:brightness-110 disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink; }
   .btn-soft { @apply bg-[#ECE8FF] text-[#3B25B8]; }
@@ -19,5 +19,7 @@
 .face.back { transform: rotateY(180deg); border-radius: 14px 4px 4px 14px; }
 .face.cover { background: #6C4DF5; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 20px; font-weight: 800; }
 .face.end { background: #15131F; color: #fff; display: grid; place-items: center; font-weight: 800; }
+@media (max-width: 720px) { .stage3d { --pw: min(160px, 42vw); } }
+@media (prefers-reduced-motion: reduce) { .leaf, .bookwrap { transition-duration: .01s; } }
 @media (max-width: 720px) { .stage3d { --pw: min(160px, 42vw); } }
 @media (prefers-reduced-motion: reduce) { .leaf, .bookwrap { transition-duration: .01s; } }
